@@ -20,6 +20,9 @@ Le projet Personalities permet de passer un test de personnalité MBTI sans insc
 
 ## Acteurs (rôles)
 
+* Utilisateur non enregistré : utilisateur qui peut effectuer un test de personnalité, obtenir un résultat
+* Utilisateur authentifié : utilisateur qui peut également sauvegarder ses résultats, les consulter à tout moment
+* Administrateur : personne qui crée, modifie, administre les questions du test
 
 
 
