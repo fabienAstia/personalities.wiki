@@ -3,10 +3,10 @@
 Le projet Personalities permet de passer un test de personnalité MBTI sans inscription, d'obtenir son résultat, de consulter les différents types de personnalité. Ce projet s'adresse à un large public.
 
 ## Principales fonctionnalités : 
-* - Ajouter des questions (admin)
-* - Modifier des questions (admin)
-* - Supprimer des questions (admin)
-* - Consulter les questions (admin)
+* Ajouter des questions (admin)
+* Modifier des questions (admin)
+* Supprimer des questions (admin)
+* Consulter les questions (admin)
 
 ### Modèle Conceptuel des Données (MCD)
 
