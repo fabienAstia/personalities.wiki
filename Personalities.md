@@ -7,6 +7,7 @@ Le projet Personalities permet de passer un test de personnalité MBTI sans insc
 * Modifier des questions (admin)
 * Supprimer des questions (admin)
 * Consulter les questions (admin)
+* Déplacer les questions (admin)
 
 ### Modèle Conceptuel des Données (MCD)
 
